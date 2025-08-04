@@ -74,9 +74,18 @@ extensions.append('sphinx.ext.todo')
 todo_include_todos = True
 todo_emit_warnings = True
 
-needs_id_regex = r"^DUNE\s+\d+"
+needs_id_regex = r'^(DUNE\s+\d+)|(DESIGN_[a-zA-Z0-9_-]+)'
 needs_role_need_template = "[{id}]"
 needs_extra_options = ["jama", "see", "notes"]
+needs_types = [
+    dict(
+        directive="design",
+        title="Design",
+        prefix="DESIGN_",
+        color="#FEDCD2",
+        style="node"
+    ),
+]
 needs_string_links = {
     # Adds link to the Sphinx-Needs configuration page
     'jama_link': {

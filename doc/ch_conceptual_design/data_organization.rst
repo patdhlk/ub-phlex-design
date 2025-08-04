@@ -41,6 +41,9 @@ They enable the framework to present data produced by one algorithm to subsequen
 Structure and Representation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. design:: Structure and Representation
+   :id: DESIGN_01
+
 The in-memory layout of a data product is determined by its type in the specified programming language.
 Phlex does not require that the in-memory representation of a data product shall be the same as its persistent representation :need:`DUNE 2`.
 In general, a single conceptual data product can be represented by multiple programming language types.

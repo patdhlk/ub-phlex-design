@@ -32,10 +32,9 @@ Conceptual Requirements
     :notes: This is ID #02 from the original DUNE document.
     :status: Approved
     :tags: Original, General, Accelerators
+    :links: DESIGN_01
 
     The framework shall separate the persistent representation of data products from their in-memory representations as seen by algorithms.
-
-- See :numref:`ch_conceptual_design/data_organization:Structure and Representation`
 
 .. req:: Full utilization of DUNE computing resources
     :collapse:
